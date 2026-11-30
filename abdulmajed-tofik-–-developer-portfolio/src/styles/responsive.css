@@ -1,0 +1,258 @@
+/* ==========================================================================
+   Responsive Media Queries
+   Breakpoints: Laptop (<= 1120px), Tablet (<= 920px), Mobile (<= 640px)
+   ========================================================================== */
+
+@media (max-width: 1240px) {
+  .desktop-nav__list {
+    gap: 13px;
+  }
+
+  .desktop-nav__link {
+    font-size: 0.8375rem;
+  }
+
+  .navbar-socials {
+    gap: 5px;
+    padding-right: 5px;
+  }
+
+  .navbar-socials .social-icon-link {
+    width: 30px;
+    height: 30px;
+  }
+}
+
+@media (max-width: 1120px) {
+  .services-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .about-pillars {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 1080px) {
+  .desktop-nav,
+  .navbar-socials {
+    display: none;
+  }
+
+  .hamburger-btn {
+    display: inline-flex;
+  }
+}
+
+@media (max-width: 960px) {
+
+  .section {
+    padding-block: 68px;
+  }
+
+  .hero-section {
+    padding-block: 52px 68px;
+  }
+
+  .hero-grid {
+    grid-template-columns: 1fr;
+    gap: 36px;
+  }
+
+  .hero-visual {
+    align-items: flex-start;
+  }
+
+  .portrait-frame {
+    max-width: 400px;
+  }
+
+  .portrait-caption {
+    text-align: left;
+  }
+
+  .hero-facts {
+    margin-top: 40px;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+  }
+
+  .about-layout,
+  .skills-categories,
+  .projects-grid,
+  .timeline-columns,
+  .contact-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .about-portrait {
+    max-width: 400px;
+  }
+
+  .cv-banner {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .site-footer__grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .site-footer__brand {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 640px) {
+  :root {
+    --header-height: 62px;
+  }
+
+  .container {
+    padding-inline: 16px;
+  }
+
+  .section {
+    padding-block: 56px;
+  }
+
+  .site-header__inner {
+    gap: 10px;
+  }
+
+  .brand-mark {
+    gap: 8px;
+    min-width: 0;
+  }
+
+  .brand-mark__monogram {
+    width: 32px;
+    height: 32px;
+    font-size: 0.875rem;
+    flex-shrink: 0;
+  }
+
+  .brand-mark__name {
+    font-size: 0.92rem;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .header-controls {
+    gap: 6px;
+  }
+
+  .control-btn {
+    min-height: 36px;
+    padding: 0 9px;
+    font-size: 0.78rem;
+  }
+
+  .control-btn--icon,
+  .hamburger-btn {
+    width: 36px;
+    height: 36px;
+  }
+
+  .hero-headline {
+    font-size: clamp(1.75rem, 7vw, 2.25rem);
+  }
+
+  .hero-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .hero-actions .btn {
+    width: 100%;
+  }
+
+  .hero-facts {
+    grid-template-columns: 1fr;
+    gap: 14px;
+    margin-top: 32px;
+    padding-top: 22px;
+  }
+
+  .about-pillars,
+  .skills-grid,
+  .services-grid,
+  .form-row-2 {
+    grid-template-columns: 1fr;
+  }
+
+  .filter-bar {
+    display: flex;
+    width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+  }
+
+  .filter-bar::-webkit-scrollbar {
+    display: none;
+  }
+
+  .filter-tab {
+    flex: 0 0 auto;
+    text-align: center;
+  }
+
+  .project-card__actions {
+    flex-direction: column;
+  }
+
+  .project-action,
+  .project-action--details {
+    width: 100%;
+    justify-content: center;
+    margin-left: 0;
+  }
+
+  .timeline-list {
+    padding-left: 18px;
+  }
+
+  .timeline-item__marker {
+    left: -24px;
+  }
+
+  .contact-info,
+  .contact-form,
+  .cv-banner,
+  .modal-panel {
+    padding: 20px;
+  }
+
+  .case-study-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .contact-direct-cta {
+    grid-template-columns: 1fr;
+  }
+
+  .cv-sheet {
+    padding: 18px;
+  }
+
+  .cv-sheet__header,
+  .cv-sheet__item-head {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .cv-sheet__contact {
+    align-items: flex-start;
+  }
+
+  .site-footer__grid {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  .site-footer__bottom {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
